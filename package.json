@@ -1,0 +1,41 @@
+{
+  "name": "task-management",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "start": "nodemon src/app.js",
+    "seed": "node src/scripts/seed.js",
+    "migrate": "npx sequelize-cli db:migrate"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.978.0",
+    "@aws-sdk/client-sqs": "^3.978.0",
+    "@aws-sdk/s3-request-presigner": "^3.978.0",
+    "@primeuix/themes": "^2.0.3",
+    "aws-sdk": "^2.1693.0",
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^3.0.3",
+    "bullmq": "^5.67.3",
+    "cors": "^2.8.6",
+    "csv-parser": "^3.2.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "ioredis": "^5.9.2",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.16.1",
+    "nodeman": "^1.1.2",
+    "nodemon": "^3.1.11",
+    "primeicons": "^7.0.0",
+    "primeng": "^21.0.4",
+    "sequelize": "^6.37.7",
+    "slugify": "^1.6.6"
+  },
+  "devDependencies": {
+    "@types/sequelize": "^4.28.20",
+    "sequelize-cli": "^6.6.5"
+  }
+}
